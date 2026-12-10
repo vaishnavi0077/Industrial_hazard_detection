@@ -13,7 +13,8 @@ INSERT INTO incident_types (code, name, description, is_active)
 VALUES
   ('PPE_VIOLATION', 'PPE Violation', 'Required personal protective equipment is missing.', TRUE),
   ('UNSAFE_POSTURE', 'Unsafe Posture', 'A potentially unsafe worker posture was detected.', TRUE),
-  ('FALL_DETECTED', 'Fall Detected', 'A potential fall incident was detected.', TRUE)
+  ('FALL_DETECTED', 'Fall Detected', 'A potential fall incident was detected.', TRUE),
+  ('RESTRICTED_ZONE_ENTRY', 'Restricted-zone Entry', 'A person entered a configured restricted zone.', TRUE)
 ON DUPLICATE KEY UPDATE
   name = VALUES(name),
   description = VALUES(description),

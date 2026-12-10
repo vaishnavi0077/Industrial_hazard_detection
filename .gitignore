@@ -31,6 +31,9 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+ai_service/output/
+ai_service/outputs/
+backend/uploads/incident_snapshots/
 
 # ==============================
 # Logs
